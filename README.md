@@ -13,6 +13,8 @@ This tool can be used to track changes in files, especially for use cases where 
 - **Continuous Monitoring**: Periodically checks for file integrity and updates the database with new hashes.
 - **Manual Operations**: Allows adding/removing files, and manually updating file hashes through an interactive CLI.
 
+*_Done as a part of my College Project back in 2024_*
+
 ---
 
 ## Main Code Parts
